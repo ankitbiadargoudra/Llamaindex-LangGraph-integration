@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "llama_index_docs": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://developers.llamaindex.ai/mcp"
+      ]
+    },
+    "docs-langchain": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://docs.langchain.com/mcp"
+      ]
+    }
+  }
+}

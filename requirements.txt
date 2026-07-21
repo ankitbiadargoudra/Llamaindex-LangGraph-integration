@@ -1,0 +1,11 @@
+langgraph
+llama-index-core
+llama-index-llms-gemini
+llama-index-embeddings-gemini
+llama-index-llms-groq
+llama-index-llms-openrouter
+qdrant-client
+llama-index-vector-stores-qdrant
+sqlalchemy
+psycopg2-binary
+python-dotenv
